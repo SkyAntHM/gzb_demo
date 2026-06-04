@@ -1,0 +1,10 @@
+Application Version: ${gzbjk.version}
+Spring Boot Version: ${spring-boot.version}
+
+   ____  _____ ____  _  __ ____
+  / ___||__  // ___|| |/ /| __ )
+ | |  _   / / \___ \|   / |  _ \
+ | |_| | / /_  ___) |   \ | |_) |
+  \____|/____||____/|_|\_\|____/
+
+  GZBJK Management System v${gzbjk.version}
